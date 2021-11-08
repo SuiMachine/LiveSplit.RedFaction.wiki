@@ -1,5 +1,5 @@
 ==Requirements==
-* An IDE like **Visual Studio 2019** (Community Edition is enough) or **Jetbrains Rider**.
+* An IDE like '''Visual Studio 2019''' (Community Edition is enough) or '''Jetbrains Rider'''.
 * A copy of Red Faction that runs correctly.
 * LiveSplit.
 * Git Bash or some Git frontend (easiest should be [Github Desktop https://desktop.github.com/]).
