@@ -27,7 +27,4 @@
 ** To split on pre-rendered cutscene change add a line '''new SplitVideoPlays("Section name to display", "level file on which to check it")'''
 * To obtain level files, you may run LiveSplit with Debugger attached by clicking start at the top of the IDE and reading the Output (you won't be able to do it if your constructors are not properly closed off).
 * Once you have all splits, remember to close the mod section with a closing curly bracket and closing parenthesis '''})'''.
-
-
-
-
+* Note that level names should be lowercase only, regardless of how they are named originally.
