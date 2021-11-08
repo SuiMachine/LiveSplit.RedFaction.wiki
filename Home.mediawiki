@@ -28,3 +28,12 @@
 * To obtain level files, you may run LiveSplit with Debugger attached by clicking start at the top of the IDE and reading the Output (you won't be able to do it if your constructors are not properly closed off).
 * Once you have all splits, remember to close the mod section with a closing curly bracket and closing parenthesis '''})'''.
 * Note that level names should be lowercase only, regardless of how they are named originally.
+* Once you're done adding all the necessary splits, click Start the top, to see if the project compiles and then navigate to Edit splits in LiveSplit and settings to see if the mod appears on the list.
+* Make sure that all the splitting works correctly.
+
+==Pushing updates via Github Desktop==
+* Once you're done editing, you'll need to make a git commit.
+* Open Github Desktop, select the LiveSplit.RedFaction repository and you should see a list of files, you have modified on the left under changes.
+* Make sure '''RedFactionSettings.cs''' is ticked, then write a commit name and a description and click Commit.
+* Make sure to push the changes to a remote branch by pressing push (or sync) in the bar at the top.
+* Then navigate to your Github page, select your fork of '''LiveSplit.RedFaction'', and create a pull request.
