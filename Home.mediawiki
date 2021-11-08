@@ -24,7 +24,7 @@
 * This should be followed by an opening curly bracket '''{'''
 * After that you define splits:
 ** To split on level change add a line '''new SplitLevelChange("Section name to display", "level file from which you're switching", "level file to which you're switching"),'''
-** To split on pre-rendered cutscene change add a line '''new SplitVideoPlays("Sectioh name to display", "level file on which to check it")'''
+** To split on pre-rendered cutscene change add a line '''new SplitVideoPlays("Section name to display", "level file on which to check it")'''
 * To obtain level files, you may run LiveSplit with Debugger attached by clicking start at the top of the IDE and reading the Output (you won't be able to do it if your constructors are not properly closed off).
 * Once you have all splits, remember to close the mod section with a closing curly bracket and closing parenthesis '''})'''.
 
