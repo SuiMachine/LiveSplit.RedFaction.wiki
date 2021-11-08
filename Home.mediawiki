@@ -9,10 +9,25 @@
 * Launch your Github client and clone the repository.
 * For Github desktop it's File -> Clone Repository and download all the files.
 
-==Edit the project in Visual Studio==
+==Set up a project in Visual Studio==
 * Open '''LiveSplit.RedFaction.sln''' in Visual Studio.
 * In '''Solution Explorer''' check if any references are missing. If '''LiveSplit.Core''' or '''UpdateManager''' show as missing, remove them from the list, then right-click on '''References''', '''Add References...''', navigate to LiveSplit directory and add '''UpdateManager.dll''' and '''LiveSplit.Core.dll'''.
 * Switch the build type to '''Debug''' in the bar at the top of the window.
 * Under '''Build''' tab, configure output path to a '''Components''' directory in '''LiveSplit'''.
 * Under '''Debug''', select '''LiveSplit.exe''' in '''LiveSplit''' directory.
+
+==Edit the project==
+* Edit '''RedFactionSettings''' code, by right-clicking on '''RedFactionSettings.cs'''.
+* Scroll down to line 19 (or the line that starts '''private static readonly Mod[] DEFAULT_MODS''') - you'll see a section with mod support.
+* Adding support for a new mod is quite easy. After the last mod in the section add:
+** '''new Mod("Name of the mod here", new List<SplitStructOverall>()'''
+* This should be followed by an opening curly bracket '''{'''
+* After that you define splits:
+** To split on level change add a line '''new SplitLevelChange("Section name to display", "level file from which you're switching", "level file to which you're switching"),'''
+** To split on pre-rendered cutscene change add a line '''new SplitVideoPlays("Sectioh name to display", "level file on which to check it")'''
+* To obtain level files, you may run LiveSplit with Debugger attached by clicking start at the top of the IDE and reading the Output (you won't be able to do it if your constructors are not properly closed off).
+* Once you have all splits, remember to close the mod section with a closing curly bracket and closing parenthesis '''})'''.
+
+
+
 
